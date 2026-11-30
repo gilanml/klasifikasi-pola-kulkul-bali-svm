@@ -1,0 +1,12 @@
+# rekaman audio dan fitur tidak diunggah
+dataset/
+fitur/
+*.wav
+*.mp3
+
+# berkas sementara
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+env/
+.venv/
